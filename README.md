@@ -1,19 +1,40 @@
-# Unblocked MCP and agent skills
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=skills">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">Unblocked MCP and agent skills</h3>
+  </a>
+</p>
 
-[Unblocked](https://getunblocked.com) gives coding agents organizational context from code, pull requests, docs, issues, and conversations. Unblocked MCP makes that context available through the Model Context Protocol. Agent skills teach agents when and how to use it.
+<p align="center">
+  Agent Skills from Unblocked
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=skills"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=skills"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=skills"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=skills"><strong>Unblocked</strong></a>
+</p>
+
+---
+
+[Unblocked](https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=skills) gives coding agents organizational context from code, pull requests, docs, issues, and conversations. Unblocked MCP makes that context available through the Model Context Protocol. Agent skills teach agents when and how to use it.
 
 This repository contains public connection documentation, [MCP Registry metadata](server.json), and agent skills. It does not contain the hosted server's implementation. The skills follow the open [Agent Skills specification](https://agentskills.io/specification).
 
 ## Connect to hosted Unblocked MCP
 
-You need an Unblocked account with access to your team's workspace. To set up Unblocked, first [connect your source code](https://docs.getunblocked.com/connecting-source-code). Then [add data sources](https://docs.getunblocked.com/configuring-data-sources) such as documentation, issue trackers, and messaging platforms to give your agents context beyond the code. Follow the [MCP setup guide](https://docs.getunblocked.com/unblocked-mcp/mcp-overview) to connect your coding agent.
+You need an Unblocked account with access to your team's workspace. To set up Unblocked, first [connect your source code](https://docs.getunblocked.com/connecting-source-code?utm_source=github&utm_medium=readme&utm_campaign=skills). Then [add data sources](https://docs.getunblocked.com/configuring-data-sources?utm_source=github&utm_medium=readme&utm_campaign=skills) such as documentation, issue trackers, and messaging platforms to give your agents context beyond the code. Follow the [MCP setup guide](https://docs.getunblocked.com/unblocked-mcp/mcp-overview?utm_source=github&utm_medium=readme&utm_campaign=skills) to connect your coding agent.
 
 1. Add a remote MCP server in a client that supports Streamable HTTP and OAuth.
 2. Set the server URL to `https://getunblocked.com/api/mcpsse`.
 3. Select Streamable HTTP, sometimes shown as HTTP in the client.
 4. Follow the client's OAuth prompt. Sign in to Unblocked and authorize the connection.
 
-See the [current remote connection instructions](https://docs.getunblocked.com/unblocked-mcp/install-other#remote-mcp) for client setup and authentication details.
+See the [current remote connection instructions](https://docs.getunblocked.com/unblocked-mcp/install-other?utm_source=github&utm_medium=readme&utm_campaign=skills#remote-mcp) for client setup and authentication details.
 
 ## MCP tools
 
@@ -21,11 +42,11 @@ The hosted MCP server exposes three tools:
 
 | MCP tool | Purpose |
 |----------|---------|
-| [`context_research`](https://docs.getunblocked.com/unblocked-mcp/mcp-context-research) | Research across code, pull requests, docs, issues, and conversations. Returns an answer with source citations. |
-| [`context_get_urls`](https://docs.getunblocked.com/unblocked-mcp/mcp-context-get-urls) | Retrieve content from one or more known URLs. |
+| [`context_research`](https://docs.getunblocked.com/unblocked-mcp/mcp-context-research?utm_source=github&utm_medium=readme&utm_campaign=skills) | Research across code, pull requests, docs, issues, and conversations. Returns an answer with source citations. |
+| [`context_get_urls`](https://docs.getunblocked.com/unblocked-mcp/mcp-context-get-urls?utm_source=github&utm_medium=readme&utm_campaign=skills) | Retrieve content from one or more known URLs. |
 | `context_get_rules` | Retrieve a repository's coding rules and conventions. |
 
-MCP tools, CLI commands, and skills are separate. The [Unblocked CLI](https://docs.getunblocked.com/unblocked-cli/cli-overview) provides commands such as `unblocked context-research` and `unblocked context-get-urls`. It also provides `context-search-*` and `context-query-*` commands. Those extra commands are not hosted MCP tools. The skills below guide agents through these workflows.
+MCP tools, CLI commands, and skills are separate. The [Unblocked CLI](https://docs.getunblocked.com/unblocked-cli/cli-overview?utm_source=github&utm_medium=readme&utm_campaign=skills) provides commands such as `unblocked context-research` and `unblocked context-get-urls`. It also provides `context-search-*` and `context-query-*` commands. Those extra commands are not hosted MCP tools. The skills below guide agents through these workflows.
 
 ## Available skills
 
@@ -52,7 +73,7 @@ On macOS and Linux, this command installs the Unblocked CLI, configures supporte
 curl -fsSL https://getunblocked.com/install-mcp.sh | bash
 ```
 
-See the [MCP setup guide](https://docs.getunblocked.com/unblocked-mcp/mcp-overview) for supported clients and platform instructions.
+See the [MCP setup guide](https://docs.getunblocked.com/unblocked-mcp/mcp-overview?utm_source=github&utm_medium=readme&utm_campaign=skills) for supported clients and platform instructions.
 
 ### Claude plugin
 
@@ -106,6 +127,6 @@ cp -r skills/<skill-name> .cursor/skills/
 
 ## Documentation and support
 
-- [Unblocked MCP product overview](https://getunblocked.com/unblocked-mcp/)
-- [Product documentation](https://docs.getunblocked.com/what-is-unblocked)
+- [Unblocked MCP product overview](https://getunblocked.com/unblocked-mcp/?utm_source=github&utm_medium=readme&utm_campaign=skills)
+- [Product documentation](https://docs.getunblocked.com/what-is-unblocked?utm_source=github&utm_medium=readme&utm_campaign=skills)
 - [Contact Unblocked support](https://getunblocked.com/dashboard?showIntercom=true)
